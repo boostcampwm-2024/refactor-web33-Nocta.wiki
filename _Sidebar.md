@@ -4,6 +4,6 @@
 - ✅ [팀의 성장목표](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%ED%8C%80%EC%9D%98-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C)
 
 ## 스프린트 회의록
-- 👟 [0106 스프린트 회의록](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%5B2025%E2%80%9001%E2%80%9006%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- 👟 [2025.01.06](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%5B2025%E2%80%9001%E2%80%9006%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## 스크럼 회의록
