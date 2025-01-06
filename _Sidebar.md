@@ -2,3 +2,8 @@
 - 🧑‍🤝‍🧑 [그라운드 룰](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 - 🏃‍♂️ [리팩토링 계획](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B3%84%ED%9A%8D)
 - ✅ [팀의 성장목표](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%ED%8C%80%EC%9D%98-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C)
+
+## 스프린트 회의록
+- 👟 [0106 스프린트 회의록](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%5B2025%E2%80%9001%E2%80%9006%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
+## 스크럼 회의록
