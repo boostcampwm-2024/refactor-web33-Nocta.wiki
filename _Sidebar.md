@@ -4,11 +4,13 @@
 - ✅ [팀의 성장목표](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%ED%8C%80%EC%9D%98-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C)
 - 🗒️ [프로젝트 계획](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B3%84%ED%9A%8D)
 ## 스프린트 회의록
-- 👟 [2025.01.06](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%5B2025%E2%80%9001%E2%80%9006%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
-- 👟 [2025.01.13](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%5B2025%E2%80%9001%E2%80%9013%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- 👟 [1주차 2025.01.06](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%5B2025%E2%80%9001%E2%80%9006%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- 👟 [2주차 2025.01.13](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%5B2025%E2%80%9001%E2%80%9013%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 ## 스크럼 회의록
+### 1주차
 - 👨‍👧‍👧 [1차 2025.01.06](https://abrupt-feta-9a9.notion.site/1-1739ff1b21c3809c8ebce2aba25fde05?pvs=4)
-- 👨‍👧‍👧 [1차 2025.01.07](https://abrupt-feta-9a9.notion.site/2-e9f7fc2812cd4d9c998c0b8c0e51c22b?pvs=4)
-- 👨‍👧‍👧 [1차 2025.01.08](https://abrupt-feta-9a9.notion.site/3-44cd4b85f52347fca241daef2b268b86?pvs=4)
-- 👨‍👧‍👧 [1차 2025.01.09](https://abrupt-feta-9a9.notion.site/4-b2861a97c1fb4fc594274781b8fce130?pvs=4)
-- 👨‍👧‍👧 [1차 2025.01.13](https://abrupt-feta-9a9.notion.site/5-d8875b1e74434760a1baecb6be917b35?pvs=4)
+- 👨‍👧‍👧 [2차 2025.01.07](https://abrupt-feta-9a9.notion.site/2-e9f7fc2812cd4d9c998c0b8c0e51c22b?pvs=4)
+- 👨‍👧‍👧 [3차 2025.01.08](https://abrupt-feta-9a9.notion.site/3-44cd4b85f52347fca241daef2b268b86?pvs=4)
+- 👨‍👧‍👧 [4차 2025.01.09](https://abrupt-feta-9a9.notion.site/4-b2861a97c1fb4fc594274781b8fce130?pvs=4)
+### 2주차
+- 👨‍👧‍👧 [5차 2025.01.13](https://abrupt-feta-9a9.notion.site/5-d8875b1e74434760a1baecb6be917b35?pvs=4)
