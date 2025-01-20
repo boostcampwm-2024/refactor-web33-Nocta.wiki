@@ -7,6 +7,7 @@
 ## 스프린트 회의록
 - 👟 [1주차 2025.01.06](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%5B2025%E2%80%9001%E2%80%9006%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - 👟 [2주차 2025.01.13](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%5B2025%E2%80%9001%E2%80%9013%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- 👟 [3주차 2025.01.20](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/%5B2025%E2%80%9001%E2%80%9020%5D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 ## 스크럼 회의록
 ### 1주차
 - 👨‍👧‍👧 [1차 2025.01.06](https://abrupt-feta-9a9.notion.site/1-1739ff1b21c3809c8ebce2aba25fde05?pvs=4)
