@@ -16,3 +16,11 @@
 - 👨‍👧‍👧 [4차 2025.01.09](https://abrupt-feta-9a9.notion.site/4-b2861a97c1fb4fc594274781b8fce130?pvs=4)
 ### 2주차
 - 👨‍👧‍👧 [5차 2025.01.13](https://abrupt-feta-9a9.notion.site/5-d8875b1e74434760a1baecb6be917b35?pvs=4)
+- 👨‍👧‍👧 [6차 2025.01.14](https://abrupt-feta-9a9.notion.site/6-d8eb4156b8f044ab80c36f5342f508d3)
+- 👨‍👧‍👧 [7차 2025.01.15](https://abrupt-feta-9a9.notion.site/7-4a7c4574c101443aaf88ec374692a68b)
+- 👨‍👧‍👧 [8차 2025.01.16](https://abrupt-feta-9a9.notion.site/8-25e178183b3d41b286582649a4c573a0?pvs=74)
+### 3주차
+- 👨‍👧‍👧 [9차 2025.01.20](https://abrupt-feta-9a9.notion.site/9-9fd2208487d143a6b05100516f5d12aa?pvs=74)
+- 👨‍👧‍👧 [10차 2025.01.21](https://abrupt-feta-9a9.notion.site/10-9222e5f547a04ce389436c7e9ff50a50)
+- 👨‍👧‍👧 [11차 2025.01.22](https://abrupt-feta-9a9.notion.site/11-2595a059430d47b09c3e0b3cf742af3b?pvs=74)
+- 👨‍👧‍👧 [12차 2025.01.23](https://abrupt-feta-9a9.notion.site/12-e313ac44045446fbb10417fdb568a158?pvs=74)
