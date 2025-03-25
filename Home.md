@@ -14,4 +14,4 @@
 - 기존 프로젝트를 리팩토링해 확장성 및 유지보수성을 높이기 위해
 
 ## 리팩토링 결과
-[CS 리팩토링 결과](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/CS-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B2%B0%EA%B3%BC)
+[CS 리팩토링 결과](https://github.com/boostcampwm-2024/refactor-web33-Nocta/wiki/2.-CS-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B2%B0%EA%B3%BC)
